@@ -1,0 +1,3 @@
+@id = 780224db-aedb-4e18-9733-50f97887eb86
+
+DELETE  https://localhost:7128/breakfast/{{id}}

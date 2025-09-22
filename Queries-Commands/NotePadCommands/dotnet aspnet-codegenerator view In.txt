@@ -1,0 +1,60 @@
+dotnet aspnet-codegenerator view Index Empty -m Student -dc StudentDbContext -outDir Views/Home -udl
+
+
+dotnet tool install -g dotnet-aspnet-codegenerator
+
+dotnet add package Microsoft.VisualStudio.Web.CodeGeneration.Design
+
+
+
+dotnet aspnet-codegenerator razorpage CustomEditPage Edit -dc RazorPagesMovieContext -m Movie -outDir Pages/Movies
+
+dotnet aspnet-codegenerator view CustomEditView Edit -dc MovieContext -m Movie -outDir Views/Movies
+
+
+-----
+dotnet tool install -g dotnet-aspnet-codegenerator
+
+dotnet add package Microsoft.VisualStudio.Web.CodeGeneration.Design --version 5.0.2
+
+dotnet aspnet-codegenerator view Create Create -m Student  -outDir Views/Student -udl -scripts
+
+
+
+dotnet aspnet-codegenerator view Edit Edit -m Flight -outDir Views/Shared -udl -scripts
+
+dotnet aspnet-codegenerator view  Details Details -m Flight -outDir Views/Flight -udl -scripts
+
+dotnet aspnet-codegenerator view List List -m Flight  -outDir Views/Student -udl -scripts
+
+dotnet aspnet-codegenerator view Create Create -m User -dc EF_DBContext -outDir Views/Home -udl -scripts
+
+dotnet aspnet-codegenerator view Index List -m Student -dc *11*Database_First_CRUD.Models.CodeFirstDBContext -outDir Views/Home -udl -scripts
+
+-------
+
+
+-- scaffold db contect
+
+dotnet ef dbcontext scaffold "Data Source=YISC1100941LT\SQLEXPRESS;Initial Catalog=DBSet_Products;Trusted_Connection=True" Microsoft.EntityFrameworkCore.SqlServer -o Models
+
+dotnet ef dbcontext scaffold "Data Source=YISC1100941LT\SQLEXPRESS;Initial Catalog=DBSet_imageupload;Trusted_Connection=True;TrustServerCertificate=True;" Microsoft.EntityFrameworkCore.SqlServer -o Models
+
+
+dotnet nuget locals all --clear
+
+
+
+dotnet-aspnet-codegenerator controller --controllerName PostController --controllerNamespace DotnetCodeGeneratorExample.Controllers --relativeFolderPath Controllers --model Post --dataContext CMSContext --layout /Views/Shared/_Layout.cshtml
+
+dotnet-aspnet-codegenerator controller --controllerName PostController --controllerNamespace DotnetCodeGeneratorExample.Controllers --relativeFolderPath Controllers --model Post --dataContext CMSContext --layout /Views/Shared/_Layout.cshtml
+
+dotnet add package Microsoft.VisualStudio.Web.CodeGeneration.Utils --version 6.0.17
+
+
+dotnet-aspnet-codegenerator controller --controllerName HomeController --controllerNamespace DotnetCodeGeneratorExample.Controllers --relativeFolderPath Controllers --view --useDefaultLayout --referenceScriptLibraries
+
+
+-- final success
+
+dotnet-aspnet-codegenerator controller --controllerName CourseController --controllerNamespace Partial_View.Controllers --relativeFolderPath Controllers --model Course --dataContext PartialDbContext --layout /Views/Shared/_Layout.cshtml

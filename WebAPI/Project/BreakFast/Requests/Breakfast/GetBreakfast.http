@@ -1,0 +1,4 @@
+# @id = 780224db-aedb-4e18-9733-50f97887eb86
+@id = 68b7e584-1b56-4049-aea5-37e1e70fc01f
+
+GET https://localhost:7128/breakfast/{{id}}

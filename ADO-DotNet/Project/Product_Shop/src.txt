@@ -1,0 +1,3 @@
+one product database
+
+having rows like id , name , price , stock , expirty

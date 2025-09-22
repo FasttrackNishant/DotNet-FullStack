@@ -1,0 +1,18 @@
+dotnet add package Microsoft.VisualStudio.Web.CodeGeneration.Design
+
+dotnet aspnet-codegenerator controller -name YourControllerName -m YourModelName -dc YourDbContextName --relativeFolderPath Controllers --useDefaultLayout --referenceScriptLibraries
+
+dotnet aspnet-codegenerator view Index Empty --relativeFolderPath Views/MyHome --useDefaultLayout
+
+
+//new cmd
+
+dotnet add package Microsoft.VisualStudio.Web.CodeGeneration.Design
+dotnet add package Microsoft.EntityFrameworkCore.Design
+
+dotnet tool install -g dotnet-aspnet-codegenerator
+
+dotnet aspnet-codegenerator view Index Empty --relativeFolderPath Views/MyHome --useDefaultLayout
+
+
+dotnet ef migrations add m1 --project ./Project.Infrastructure --startup-project ./Project.API

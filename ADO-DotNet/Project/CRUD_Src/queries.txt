@@ -1,0 +1,21 @@
+CREATE TABLE Products (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    Name VARCHAR(100) NOT NULL,
+    Price DECIMAL(10, 2) NOT NULL,
+    Stock INT NOT NULL,
+    ExpiryDate DATE NOT NULL
+);
+
+
+SELECT Id, Name, Price, Stock, ExpiryDate FROM Products;
+
+
+INSERT INTO Products (Name, Price, Stock, ExpiryDate)
+VALUES (@Name, @Price, @Stock, @ExpiryDate);
+
+DELETE FROM Products WHERE Id = @Id;
+
+
+UPDATE Products
+SET Name = @Name, Price = @Price, Stock = @Stock, ExpiryDate = @ExpiryDate
+WHERE Id = @Id;

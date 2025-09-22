@@ -1,0 +1,21 @@
+@id = 780224db-aedb-4e18-9733-50f97887eb86
+
+PUT https://localhost:7128/breakfast/{{id}}
+Content-Type: application/json
+
+{
+    "name": "Vegan Sunshine 222",
+    "description": "Vegan everything! Join us for a healthy breakfast..",
+    "startDateTime": "2022-04-08T08:00:00",
+    "endDateTime": "2022-04-08T11:00:00",
+    "savory": [
+        "Oatmeal",
+        "Avocado Toast",
+        "Omelette",
+        "Salad"
+    ],
+    "Sweet": [
+        "Cookie"
+    ]
+}
+

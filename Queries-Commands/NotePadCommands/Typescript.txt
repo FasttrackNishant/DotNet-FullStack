@@ -1,0 +1,7 @@
+npm install -g ts-node typescript '@types/node'
+
+npm install -g typescript
+
+tsc helloworld.ts
+
+

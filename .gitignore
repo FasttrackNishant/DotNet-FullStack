@@ -1,0 +1,106 @@
+# ----- Core build artifacts (recursive) -----
+**/bin/
+**/obj/
+**/[Bb]uild/
+**/[Dd]ebug/
+**/[Rr]elease/
+**/x64/
+**/x86/
+**/[Aa]rtifacts/
+*.log
+
+# ----- IDE (recursive) -----
+.vs/
+**/.vs/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+**/.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ----- .NET / ASP.NET Core -----
+project.lock.json
+project.fragment.lock.json
+**/artifacts/
+
+# EF Core / DB files
+**/Migrations/**/obj/
+**/*.mdf
+**/*.ldf
+**/App_Data/*.mdf
+**/App_Data/*.ldf
+
+# ----- Frontend (Angular/React/etc.) -----
+**/node_modules/
+**/bower_components/
+**/dist/
+**/build/
+**/coverage/
+.npm/
+.npmrc
+yarn.lock
+pnpm-lock.yaml
+package-lock.json
+
+# Angular cache and environments
+**/.angular/
+**/.angular/cache/
+**/src/environments/environment*.ts
+
+# ----- Web assets -----
+**/wwwroot/lib/
+**/wwwroot/dist/
+libman.json
+**/lib/
+**/.tmp/
+
+# ----- Logs & temp -----
+*.pid
+*.seed
+*.pid.lock
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tgz
+*.tmp
+tmp/
+
+# ----- Tools & caches -----
+**/.ionide/
+**/ReSharper*/
+**/_Resharper*/
+*.DotSettings.user
+StyleCop.Cache
+*.ncrunchsolution
+*.ncrunchproject
+**/.nCrunchTemp/
+.sass-cache/
+
+# ----- OS & misc -----
+.DS_Store
+Thumbs.db
+
+# ----- Secrets & env -----
+
+# ----- NuGet / paket -----
+**/packages/
+*.nupkg
+*.snupkg
+**/.nuget/
+.paket/
+paket-files/
+
+# ----- Test results / coverage -----
+**/TestResult*
+**/TestResults/
+*.coverage
+*.coveragexml
+**/.coverage/
+**/.coverageout/
+**/coverage/
+.opencover.xml
+lcov.info

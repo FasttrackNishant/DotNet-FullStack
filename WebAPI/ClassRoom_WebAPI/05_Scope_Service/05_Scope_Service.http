@@ -1,0 +1,6 @@
+@_05_Scope_Service_HostAddress = http://localhost:5108
+
+GET {{_05_Scope_Service_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,123 @@
+dotnet add package Microsoft.EntityFrameworkCore --version 5.0.17
+
+dotnet tool install --global dotnet-ef --version 5.0.1
+
+dotnet add package Microsoft.EntityFrameworkCore --version 5.0.17
+dotnet add package Microsoft.EntityFrameworkCore.Tools --version 5.0.17
+dotnet add package Microsoft.EntityFrameworkCore.SqlServer --version 5.0.17
+dotnet add package Microsoft.EntityFrameworkCore.Design --version 5.0.17
+
+
+dotnet add package Microsoft.VisualStudio.Web.CodeGeneration.Design --version 5.0.2
+
+--------
+
+dotnet tool install -g dotnet-aspnet-codegenerator
+
+dotnet add package Microsoft.EntityFrameworkCore.Design --version 5.0.17
+
+
+dotnet add package Microsoft.VisualStudio.Web.CodeGeneration.Design --version 5.0.2
+
+dotnet-aspnet-codegenerator controller --controllerName DepartmentController --controllerNamespace _10_Code_First.Controllers --relativeFolderPath Controllers --model Department
+ --dataContext AppDBContext --layout /Views/Shared/_Layout.cshtml
+
+
+
+---
+core   -> dbcontext 
+design
+sqlserver
+
+
+
+ dotnet-aspnet-codegenerator controller --controllerName EmployeeController --controllerNamespace _10_Code_First.Controllers --relativeFolderPath Controllers --model Employee
+ --dataContext AppDBContext --layout /Views/Shared/_Layout.cshtml
+
+
+
+---------
+for version 6
+
+dotnet add package Microsoft.EntityFrameworkCore --version 5.0.17
+
+
+dotnet add package Microsoft.EntityFrameworkCore --version 6.0.19
+dotnet add package Microsoft.EntityFrameworkCore.Tools --version 6.0.19
+dotnet add package Microsoft.EntityFrameworkCore.SqlServer --version 6.0.19
+dotnet add package Microsoft.EntityFrameworkCore.Design --version 6.0.19
+
+
+dotnet add package Microsoft.AspNetCore.Identity.EntityFrameworkCore --version 6.0.19
+
+
+dotnet add package Microsoft.Extensions.Identity.Core --version 6.0.19
+dotnet add package Microsoft.AspNetCore.Identity.EntityFrameworkCore --version 6.0.19
+
+
+dotnet add package Microsoft.AspNetCore.Identity.EntityFrameworkCore
+dotnet add package Microsoft.Extensions.Identity.Core
+--- for version 8
+
+  
+dotnet add package Microsoft.EntityFrameworkCore
+dotnet add package Microsoft.EntityFrameworkCore.Tools 
+dotnet add package Microsoft.EntityFrameworkCore.SqlServer 
+dotnet add package Microsoft.EntityFrameworkCore.Design 
+
+ 
+-----------------------------------------
+
+"ConnectionStrings": {
+		"dbcs": "Data Source=YISC1100941LT\\SQLEXPRESS;Initial Catalog=EF_ClassRoom_SP;Trusted_Connection=True;TrustServerCertificate=True"
+  }
+
+
+var connectionString = builder.Configuration.GetConnectionString("dbcs") ?? throw new InvalidOperationException("Connection string 'AppDBContextConnection' not found.");
+builder.Services.AddDbContext<PartialDbContext>(options => options.UseSqlServer(connectionString));
+
+
+-- for identity 
+
+dotnet new mvc -f net8.0 -o 16_Authetication --auth Individual
+--------------------
+pm>
+
+add-migration
+name: m1
+
+update-database
+--------------------
+dotnet cli
+
+dotnet tool install --global dotnet-ef --version 5.0.17
+dotnet ef migrations add IdentityClassDB 
+	
+
+-- to remove file
+dotnet ef migration remove
+
+
+
+
+
+--- code first
+ef core
+design
+usesql server
+
+
+
+
+
+-----------
+Using JWT
+
+
+dotnet add package Microsoft.AspNetCore.Authentication.JwtBearer
+
+
+
+
+
+

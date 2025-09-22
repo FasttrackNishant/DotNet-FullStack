@@ -1,0 +1,55 @@
+Angular Commands
+
+# First, uninstall the current Angular CLI globally
+npm uninstall -g @angular/cli
+
+# Clear npm cache
+npm cache clean --force
+
+# Install Angular CLI version 14 globally
+npm install -g @angular/cli@14
+
+# Verify the installation
+ng version
+
+
+
+---- with module new project
+ng new my-app --no-standalone
+
+
+--- only module file
+
+# Generate the main module
+ng generate module app --flat
+
+
+--- dont want css file for creating component
+
+	ng g c user1 --inline-style
+
+-- no html file
+	ng g c user2 --inline-template
+
+npm i bootstrap
+
+npm i jquery
+
+
+
+npx @angular/cli@16 new testing_demo --no-standalone
+
+
+
+ "styles": [
+              "node_modules/bootstrap/dist/css/bootstrap.min.css",
+              "src/styles.css"
+            ],
+            "scripts": [
+              "node_modules/jquery/dist/jquery.min.js",
+              "node_modules/bootstrap/dist/js/bootstrap.min.js"
+            ]
+
+
+
+
